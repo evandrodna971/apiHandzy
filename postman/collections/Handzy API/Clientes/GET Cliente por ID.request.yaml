@@ -1,0 +1,5 @@
+$kind: http-request
+name: GET Cliente por ID
+order: 2000
+method: GET
+url: 'http://localhost:8080/clientes/1'

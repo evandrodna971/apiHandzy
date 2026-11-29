@@ -1,0 +1,14 @@
+$kind: http-request
+name: POST Cliente
+order: 1000
+method: POST
+url: 'http://localhost:8080/clientes'
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "nome": "Evandro Batista da Silva 5156801",
+      "clienteDesde": "2026-11-29"
+    }

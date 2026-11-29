@@ -1,0 +1,15 @@
+$kind: http-request
+name: PUT Produto
+order: 4000
+method: PUT
+url: 'http://localhost:8080/produtos/1'
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "nome": "Gestão de Tráfego Pago - Google e Meta Ads",
+      "preco": 2800.00,
+      "estoque": true
+    }

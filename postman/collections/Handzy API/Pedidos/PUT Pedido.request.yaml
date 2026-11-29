@@ -1,0 +1,15 @@
+$kind: http-request
+name: PUT Pedido
+order: 4000
+method: PUT
+url: 'http://localhost:8080/pedidos/1'
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "clienteId": 1,
+      "produtoId": 1,
+      "quantidade": 5
+    }
