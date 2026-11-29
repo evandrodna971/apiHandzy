@@ -1,0 +1,14 @@
+$kind: http-request
+name: PUT Cliente
+order: 4000
+method: PUT
+url: 'http://localhost:8080/clientes/1'
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "nome": "Evandro Batista da Silva 5156801",
+      "clienteDesde": "2026-11-29"
+    }

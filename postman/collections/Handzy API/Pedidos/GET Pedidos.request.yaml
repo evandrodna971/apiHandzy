@@ -1,0 +1,5 @@
+$kind: http-request
+name: GET Pedidos
+order: 3000
+method: GET
+url: 'http://localhost:8080/pedidos'

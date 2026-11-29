@@ -1,0 +1,5 @@
+$kind: http-request
+name: DELETE Cliente
+order: 5000
+method: DELETE
+url: 'http://localhost:8080/clientes/1'

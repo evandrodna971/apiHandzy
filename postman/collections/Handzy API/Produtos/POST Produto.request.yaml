@@ -1,0 +1,15 @@
+$kind: http-request
+name: POST Produto
+order: 1000
+method: POST
+url: 'http://localhost:8080/produtos'
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "nome": "Gestão de Tráfego Pago - Google e Meta Ads",
+      "preco": 2500.00,
+      "estoque": true
+    }
